@@ -1,0 +1,21 @@
+{
+  "identifier": "lutris-read",
+  "description": "Permite ler diretórios e arquivos do Lutris",
+  "permissions": [
+    "core:default",
+    "fs:default",
+    "fs:allow-read-dir",
+    "fs:allow-read-file"
+  ],
+  "allow": [
+    {
+      "path": "$HOME/.local/share/lutris/**"
+    },
+    {
+      "path": "$HOME/.cache/lutris/**"
+    },
+    {
+      "path": "$HOME/.var/app/net.lutris.Lutris/**"
+    }
+  ]
+}
